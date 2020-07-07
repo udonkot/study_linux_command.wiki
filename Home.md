@@ -58,6 +58,3 @@ Welcome to the study_linux_command wiki!
 1. プロセスkill
 1. シェルスクリプト作成３
 
-
-ブランチを作成する。
-
