@@ -1,7 +1,7 @@
 Welcome to the study_linux_command wiki!
 
 ## はじめに
-本プロジェクトは新人教育用に用意したLinuxコマンド問題集とする。
+本リポジトリは新人教育用に用意したLinuxコマンド問題を管理するものとする。
 
 ## 目的
 問題形式でLinuxのコマンドを実行しながら、操作感を覚えていく。
@@ -10,4 +10,7 @@ Welcome to the study_linux_command wiki!
 * Linux(Unix)環境が構築済みであること
 * 環境がない場合はWSL(Ubuntu)等、用意すること
 
-## 問題
+## 使用方法
+1. 本リポジトリをforkする。
+1. 問題を解いたら解答をPullRequestする。
+1. 
