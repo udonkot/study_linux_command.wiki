@@ -11,6 +11,7 @@ Welcome to the study_linux_command wiki!
 * 環境がない場合はWSL(Ubuntu)等、用意すること
 
 ## 使用方法
-1. 本リポジトリをforkする。
+1. 新人向けに本リポジトリをforkする。
+2. ブランチを作成する。
 1. 問題を解いたら解答をPullRequestする。
 1. 
